@@ -11,31 +11,30 @@ THIS VIDEO AND ALL OF IT'S FILES ARE UNDER [APACHE LICENSE](./LICENSE) MEANING T
 
 
 
-                                                _________
-                                                |       |
-                                                |   *   |
-                                                | *   * |
-                                             ___|_______|___
-                                                   / \ 
-                                                  /   \ 
-                                                 /     \ 
-                                                / ^..-> \ 
-                                               /  < & >  \ 
-                                              /    __     \ 
-                                             /_____________\ 
-                                                               
-                                                               
-                                          WE NEED TO GET IT ALL   
-                                       WE NEED    TO OWN    IT ALL   
-                                    WE NEED  ^..> TO KEEP  ^^  IT ALL   
-                                 WE NEED  <-- >   TO HOST  < & >  IT ALL   
-                              W̲E̲N̲E̲E̲D̲T̲O̲H̲O̲S̲T̲A̲L̲L̲O̲F̲I̲T̲   &̲   N̲O̲N̲E̲O̲F̲I̲T̲A̲T̲H̲O̲M̲E̲A̲T̲A̲L̲L̲   
-                           WE NEED TO  ^.>   LEARN HOW TO   ^.^^\  UPON IT All   
-                        WE NEED TO   <-- >   LEARN HOW TO    < -->  TROUGH IT All   
-                     WE NEED TO     <___>    LEARN HOW TO     <____>   ACT UPON IT All   
-                  UWANBHFBSDJSN&NFJNSNS&NSHSJ&TQ    &    EEBNAJNNXD&NDJNAJHF&NSJSNAIT̲A̲L̲L̲   
-               WE NEED TO   LEARN FROM IT      WE NEED TO    LEARN HOW TO   ACT UPON IT All   
-            WE NEED TO <_> LEARN FROM IT  <_>  WE NEED TO <_> LEARN HOW TO  <_> CHANGE IT All   
-         WE NEED TO  <__> LEARN FROM IT < & >  WE NEED TO <__> LEARN HOW TO  <__> ACT UPON IT All   
-      WE NEED TO  <___>  LEARN FROM IT < && >  WE NEED TO <___> LEARN HOW TO  <____> ACT UPON IT All       
+                                             _________
+                                             |       |
+                                             |   *   |
+                                             | *   * |
+                                          ___|_______|___
+                                                / \ 
+                                               /   \ 
+                                              /     \ 
+                                             / ^..-> \ 
+                                            /  < & >  \ 
+                                           /    __     \ 
+                                          /_____________\ 
+                                                            
+                                                            
+                                       WE NEED TO GET IT ALL   
+                                    WE NEED    TO OWN    IT ALL   
+                                 WE NEED  ^..> TO KEEP  ^^  IT ALL   
+                              WE NEED  <-- >   TO HOST  < & >  IT ALL   
+                           W̲E̲N̲E̲E̲D̲T̲O̲H̲O̲S̲T̲A̲L̲L̲O̲F̲I̲T̲   &̲   N̲O̲N̲E̲O̲F̲I̲T̲A̲T̲H̲O̲M̲E̲A̲T̲A̲L̲L̲   
+                        WE NEED TO  ^.>   LEARN HOW TO   ^.^^\  UPON IT All   
+                     WE NEED TO   <-- >   LEARN HOW TO    < -->  TROUGH IT All   
+                  WE NEED TO     <___>    LEARN HOW TO     <____>   ACT UPON IT All   
+               UWANBHFBSDJSN&NFJNSNS&NSHSJ&TQ    &    EEBNAJNNXD&NDJNAJHF&NSJSNAIT̲A̲L̲L̲   
+            WE NEED TO   LEARN FROM IT      WE NEED TO    LEARN HOW TO   ACT UPON IT All   
+         WE NEED TO <_> LEARN FROM IT  <_>  WE NEED TO <_> LEARN HOW TO  <_> CHANGE IT All   
+      WE NEED TO  <__> LEARN FROM IT < & >  WE NEED TO <__> LEARN HOW TO  <__> ACT UPON IT All
 
