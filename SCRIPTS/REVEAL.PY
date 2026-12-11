@@ -16,7 +16,8 @@ Default mode:
 
 Usage: python reveal_duplicate.py input.txt output.txt DURATION_SECONDS [--seed N] [--fps F] [--shuffle-letters]
 
-Example: python3 REVEAL.PY INPUT.TXT OUTPUT.TXT 60 --shuffle-letters
+Example 1: python3 REVEAL.PY INPUT.TXT OUTPUT.TXT 100
+Example 2: python3 REVEAL.PY INPUT.TXT OUTPUT.TXT 200 --shuffle-letters
 """
 
 import argparse
